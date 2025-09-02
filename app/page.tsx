@@ -35,10 +35,10 @@ export default function Page() {
         {/* Sticky canvas: flying pixels with crossfade into crisp image */}
         <FlyingPixelsCanvas
           src={
-            "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pookalam%202.jpg-Zc4z5OnXRS9qMfjKAIbDm5MqEC4oYS.jpeg"
+            "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pookalam%203-FKmQ7VHH9LCQOWgoHqKasiojVw1AVc.png"
           }
           revealSrc={
-            "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pookalam%202.jpg-Zc4z5OnXRS9qMfjKAIbDm5MqEC4oYS.jpeg"
+            "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pookalam%203-FKmQ7VHH9LCQOWgoHqKasiojVw1AVc.png"
           }
           wrapperRef={wrapperRef}
           sample={4}

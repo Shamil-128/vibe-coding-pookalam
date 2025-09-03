@@ -4,6 +4,8 @@ import { useRef, useState } from "react"
 import FlyingPixelsCanvas from "@/components/flying-pixels-canvas"
 import dynamic from "next/dynamic"
 import SignificanceAccordion from "@/components/significance-accordion"
+import InteractionZone from "@/components/interaction-zone"
+import ScrollHint from "@/components/scroll-hint"
 
 const FireworksCanvas = dynamic(() => import("@/components/fireworks-canvas"), { ssr: false })
 
@@ -23,6 +25,7 @@ export default function Page() {
 
   return (
     <main className="bg-white text-foreground">
+      <ScrollHint />
       {/* First screen: blank white */}
       <section className="h-screen w-full bg-white" aria-label="Blank white opening screen" />
 
@@ -51,8 +54,7 @@ export default function Page() {
           onProgress={(p) => setProgress(p)}
           onAssembledChange={(done) => setAssembled(done)}
         />
-
-        {/* Overlay fireworks ONLY (no heading overlay). Heading is moved below the image per request */}
+        {/* Overlay fireworks ONLY */}
         <div className="pointer-events-none sticky top-0 h-screen w-screen">
           <div className="absolute inset-0">
             <FireworksCanvas
@@ -64,6 +66,7 @@ export default function Page() {
         </div>
       </section>
 
+      {/* Festival heading below the transitioned image */}
       <section className="mx-auto w-full max-w-5xl px-6 pt-10 pb-4 md:pt-14" aria-label="Festival heading">
         <div className="text-center">
           <h1
@@ -107,6 +110,19 @@ export default function Page() {
           {/* Button-like, single-open accordion component */}
           <SignificanceAccordion />
         </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-5xl px-6 pb-16" aria-labelledby="interaction-zone-title">
+        <h2
+          id="interaction-zone-title"
+          className="text-pretty font-sans text-2xl md:text-3xl font-semibold mb-4 text-black"
+        >
+          Interaction Zone
+        </h2>
+        <p className="text-sm text-black/70 mb-4">
+          Share your home‑made pookalam and like your favorites. The most‑liked pookalam is featured below.
+        </p>
+        <InteractionZone />
       </section>
     </main>
   )

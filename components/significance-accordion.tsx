@@ -73,7 +73,7 @@ export default function SignificanceAccordion() {
     return (
       <Accordion type="single" collapsible className="w-full">
         <AccordionItem value="content" className="rounded-lg border bg-card">
-          <AccordionTrigger className="hover:no-underline rounded-lg px-4 py-3 text-base font-medium bg-[#B40603] text-white shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FEFD4C] focus-visible:ring-offset-2 data-[state=open]:bg-[#a00503]">
+          <AccordionTrigger className="hover:no-underline rounded-md px-4 py-3 text-base font-medium bg-gray-200 text-black shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-2 data-[state=open]:bg-gray-300">
             Significance of Pookalam in Onam
           </AccordionTrigger>
           <AccordionContent>
@@ -88,7 +88,7 @@ export default function SignificanceAccordion() {
     <Accordion type="single" collapsible className="w-full space-y-3">
       {filtered.map((sec) => (
         <AccordionItem key={sec.id} value={sec.id} className="rounded-lg border bg-card">
-          <AccordionTrigger className="hover:no-underline rounded-lg px-4 py-3 text-base font-medium bg-[#B40603] text-white shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FEFD4C] focus-visible:ring-offset-2 data-[state=open]:bg-[#a00503]">
+          <AccordionTrigger className="hover:no-underline rounded-md px-4 py-3 text-base font-medium bg-gray-200 text-black shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-2 data-[state=open]:bg-gray-300">
             {sec.title}
           </AccordionTrigger>
           <AccordionContent>
